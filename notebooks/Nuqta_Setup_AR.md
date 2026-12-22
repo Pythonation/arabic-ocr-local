@@ -43,13 +43,13 @@ brew install llama.cpp
 
 <div dir="rtl">
 
-- **على Mac مع Homebrew:** اكتب `llama-server` بدل `./llama-server`.
-- **على Linux:** إذا كان المشغّل في مجلد آخر فاكتب مساره الكامل بدل `./llama-server`.
-- **على Windows (PowerShell):** اكتب `.\llama-server.exe` بدل `./llama-server`، أو مساره الكامل.
-- الخياران `-ngl 0` و`--no-mmproj-offload` يعنيان: اعمل على المعالج وحده.
-- الخيار `-t 4` هو عدد الخيوط. زده إذا كان معالجك أقوى.
+- **على Mac مع Homebrew:** اكتب `llama-server` بدل <code dir="ltr">./llama-server</code>.
+- **على Linux:** إذا كان المشغّل في مجلد آخر فاكتب مساره الكامل بدل <code dir="ltr">./llama-server</code>.
+- **على Windows (PowerShell):** اكتب <code dir="ltr">.\llama-server.exe</code> بدل <code dir="ltr">./llama-server</code>، أو مساره الكامل.
+- الخياران <code dir="ltr">-ngl 0</code> و<code dir="ltr">--no-mmproj-offload</code> يعنيان: اعمل على المعالج وحده.
+- الخيار <code dir="ltr">-t 4</code> هو عدد الخيوط. زده إذا كان معالجك أقوى.
 
-**تأكد أنه يعمل:** افتح <http://127.0.0.1:18879/health> في المتصفح. يجب أن ترى `{"status":"ok"}`.
+**تأكد أنه يعمل:** افتح <http://127.0.0.1:18879/health> في المتصفح. يجب أن ترى <code dir="ltr">{"status":"ok"}</code>.
 
 ## 4. افتح الدفتر
 
