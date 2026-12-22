@@ -1,0 +1,6 @@
+﻿position,configuration,clean_strict_rank,modern_hand_rank,maghrebi_hand_rank,heritage_anchors_rank,poetry_order_rank,table_rank,sum_lower_is_better
+1,نقطة 0.8B,1.5,1,2,4.5,1,1.5,11.5
+2,Mistral Studio,1.5,2,2,1,3.5,3,13
+3,ورقة 0.1.2,3,4,4,2.5,3.5,1.5,18.5
+4,Falcon CPU INT16,4,3,2,2.5,3.5,4,19
+5,Falcon CPU W4,5,5,5,4.5,3.5,5,28

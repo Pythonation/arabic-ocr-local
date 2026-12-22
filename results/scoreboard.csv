@@ -1,0 +1,6 @@
+﻿configuration,print_base_errors_of_495,print_strict_errors_of_632,heritage_anchors_correct_of_5,modern_hand_errors_of_150,maghrebi_hand_errors_of_157,table_values_correct_of_4,table_digit_shapes_of_4,opening_couplet_in_order
+نقطة 0.8B,0,0,1,7,97,4,4,yes
+Mistral Studio,0,0,3,13,98,4,4,no
+ورقة 0.1.2,0,1,2,48,135,4,4,no
+Falcon CPU INT16,8,27,2,40,98,3,3,no
+Falcon CPU W4,17,44,1,54,367,4,0,no
