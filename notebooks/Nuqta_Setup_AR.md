@@ -10,9 +10,9 @@
 
 ## 1. المشغّل: llama.cpp
 
-**Linux وWindows:** نزّل نسخة CPU المناسبة لجهازك من [llama.cpp b13373](https://github.com/ggml-org/llama.cpp/releases/tag/b13373) وفك ضغطها. هذه هي النسخة التي اختبرناها.
+**على Linux وWindows:** نزّل نسخة CPU المناسبة لجهازك من [llama.cpp b13373](https://github.com/ggml-org/llama.cpp/releases/tag/b13373) وفك ضغطها. هذه هي النسخة التي اختبرناها.
 
-**Mac:** أسهل طريق هو Homebrew (يثبّت أحدث نسخة، لا b13373):
+**على Mac:** أسهل طريق هو Homebrew (يثبّت أحدث نسخة، لا b13373):
 
 </div>
 
@@ -43,11 +43,11 @@ brew install llama.cpp
 
 <div dir="rtl">
 
-- **Mac مع Homebrew:** اكتب `llama-server` بدل `./llama-server`.
-- **Linux:** إذا كان المشغّل في مجلد آخر فاكتب مساره الكامل بدل `./llama-server`.
-- **Windows (PowerShell):** اكتب `.\llama-server.exe` بدل `./llama-server`، أو مساره الكامل.
-- `-ngl 0` و`--no-mmproj-offload` يعنيان: اعمل على المعالج وحده.
-- `-t 4` هو عدد الخيوط. زده إذا كان معالجك أقوى.
+- **على Mac مع Homebrew:** اكتب `llama-server` بدل `./llama-server`.
+- **على Linux:** إذا كان المشغّل في مجلد آخر فاكتب مساره الكامل بدل `./llama-server`.
+- **على Windows (PowerShell):** اكتب `.\llama-server.exe` بدل `./llama-server`، أو مساره الكامل.
+- الخياران `-ngl 0` و`--no-mmproj-offload` يعنيان: اعمل على المعالج وحده.
+- الخيار `-t 4` هو عدد الخيوط. زده إذا كان معالجك أقوى.
 
 **تأكد أنه يعمل:** افتح <http://127.0.0.1:18879/health> في المتصفح. يجب أن ترى `{"status":"ok"}`.
 
@@ -85,7 +85,7 @@ Path("output.txt").write_text(result.text, encoding="utf-8")
 | --- | --- |
 | `Connection refused` أو `Connection error` | الخادم لا يعمل. ارجع إلى الخطوة 3 واترك نافذته مفتوحة |
 | `address already in use` | المنفذ 18879 مشغول. غيّر الرقم في الأمر، وغيّره في الدفتر أيضًا |
-| `No module named nuqta` | ثبّت المكتبة في بيئة Jupyter نفسها: نفّذ `%pip install nuqta-ocr==0.4.0` داخل خلية |
+| `No module named nuqta` | ثبّت المكتبة في بيئة Jupyter نفسها: نفّذ <code dir="ltr">%pip install nuqta-ocr==0.4.0</code> داخل خلية |
 | الملف غير موجود | افتح Jupyter من مجلد `notebooks`، فالدفتر والعينة يجب أن يكونا معًا |
 | `unknown model architecture` | نسخة llama.cpp قديمة. نزّل b13373 أو أحدث |
 
